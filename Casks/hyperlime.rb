@@ -2,8 +2,8 @@
 # scripts/bundle-macos.sh --cask (the release workflow attaches it to the
 # release); copy it to Casks/hyperlime.rb in a tap. See docs/releasing.md.
 cask "hyperlime" do
-  version "0.1.0"
-  sha256 "4469caf97ae59e4c03029a815e6e88605bae8e2920165f782c17299ddf2f9cc7"
+  version "0.1.1"
+  sha256 "9014b7b87573807ed417f03903f696dcd99b602d7f57467156e768f989596a76"
 
   url "https://github.com/wolfposd/hyperlime-text/releases/download/v#{version}/Hyperlime-#{version}-macos-arm64.dmg"
   name "Hyperlime"
